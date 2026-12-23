@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zjbellows.com/sitemap.xml
